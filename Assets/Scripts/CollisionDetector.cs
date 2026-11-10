@@ -25,11 +25,6 @@ public class CollisionDetector : MonoBehaviour
             playerCollisionManager.ProcessHit();
         }
     }
-
-    /*private void OnCollisionExit(Collision other)
-    {
-        GetComponent<MeshRenderer>().material.color = normalColor;
-    }*/
 }
 
 // HAY QUE HACER QUE SE CARGGUE LA ESCENA NUMERO 2

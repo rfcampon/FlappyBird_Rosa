@@ -9,11 +9,15 @@ public class LevelController : MonoBehaviour
     
     [SerializeField] GameObject EndGamePanel;
     [SerializeField] TMP_Text finalPoints;
+
+    PlayerInputController _player;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        //Variable para parar el jugador al final del juego
+        _player = FindAnyObjectByType<PlayerInputController>();
+
     }
 
     // Update is called once per frame
@@ -50,8 +54,11 @@ public class LevelController : MonoBehaviour
     //METODO PARA MOSTRAR PUNTEACION AL FINAL DEL JUEGO
     public void FinishGame()
     {
+        _player.speed = 0;
+        _player.rb.useGravity = false;
+        _player.JumpForce = 0;
         EndGamePanel.SetActive(true); //Activamos el panel para que se vea por pantalla
         finalPoints.text = "Puntos Totales: " + GameSceneManager.Instance.points.ToString();
-        Time.timeScale = 0f; //No se para que es esta linea
+        
     }
 }

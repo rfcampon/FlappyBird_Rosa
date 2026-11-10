@@ -945,7 +945,7 @@ Transform:
   m_GameObject: {fileID: 424232206}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -6.48, y: 8.02, z: -2.47885}
+  m_LocalPosition: {x: -9.86, y: 8.02, z: -2.47885}
   m_LocalScale: {x: 1, y: 1.7612, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -965,6 +965,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 489c720f4cccc804796919e168e65626, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInputController
+  rb: {fileID: 0}
   JumpForce: 8
   directionVector: {x: 0, y: 0, z: 0}
   speed: 0
@@ -3004,7 +3005,7 @@ Transform:
   m_GameObject: {fileID: 1882207859}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 14.7, y: 10.32, z: -2.47885}
+  m_LocalPosition: {x: 14.4, y: 10.32, z: -2.47885}
   m_LocalScale: {x: 0.48179, y: 19.556055, z: 19.28576}
   m_ConstrainProportionsScale: 0
   m_Children: []
